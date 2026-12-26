@@ -1,0 +1,32 @@
+{
+  "project_name": "7F_Regular_RC_Frame_Template",
+  "structure_type": "框架结构",
+  "limits": {
+    "period_ratio_max": 0.90,
+    "drift_eq_denom_min": 550,
+    "disp_ratio_max": 1.20,
+    "min_shear_ratio_pct": 1.60,
+    "gw_ratio_min": 10.0,
+    "gw_ratio_no_pdelta": 20.0,
+    "mass_ratio_max": 1.50,
+    "col_uc_max": 0.85,
+    "eff_mass_min_pct": 90.0
+  },
+  "params": {
+    "WO": "0.45",
+    "roughness_contains": "B",
+    "NAF": "7.00",
+    "KD_in": ["III", "Ⅲ", "3"],
+    "group_contains": "二",
+    "TG": "0.55",
+    "TC": "0.70",
+    "NF": "3",
+    "NGZDJ_no_upgrade": true,
+    "bi_eq": "是",
+    "eccen": "是",
+    "live_unfav": "7",
+    "JB": "360",
+    "JC": "360",
+    "check_snow_no_combo": true
+  }
+}

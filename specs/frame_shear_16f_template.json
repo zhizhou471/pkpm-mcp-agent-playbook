@@ -1,0 +1,36 @@
+{
+  "project_name": "16F_Stepped_Terrace_Frame_Shear_Template",
+  "structure_type": "框架-剪力墙结构",
+  "limits": {
+    "period_ratio_max": 0.85,
+    "drift_eq_denom_min": 800,
+    "disp_ratio_max": 1.20,
+    "min_shear_ratio_pct": 1.60,
+    "gw_ejd_min": 1.4,
+    "gw_ejd_no_pdelta": 2.7,
+    "mass_ratio_max": 1.50,
+    "col_uc_max": 0.85,
+    "eff_mass_min_pct": 90.0
+  },
+  "params": {
+    "WO": "0.45",
+    "roughness_contains": "B",
+    "NAF": "7.00",
+    "KD_in": ["III", "Ⅲ", "3"],
+    "group_contains": "二",
+    "TG": "0.55",
+    "TC": "0.80",
+    "NF": "2",
+    "NW": "2",
+    "MBASE": "1",
+    "MQIANGU": "2",
+    "BLZ": "0.70",
+    "NGZDJ_no_upgrade": true,
+    "bi_eq": "是",
+    "eccen": "是",
+    "live_unfav": "17",
+    "JB": "360",
+    "JC": "360",
+    "check_snow_no_combo": true
+  }
+}
