@@ -4,3 +4,4 @@ __pycache__/
 out_parsed/
 *.OUT
 *.bak
+gate_report.md

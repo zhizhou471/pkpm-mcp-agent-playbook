@@ -22,7 +22,13 @@ from pathlib import Path
 def read_gb(path: Path) -> str:
     if not path.exists():
         return ""
-    return path.read_bytes().decode("gb18030", errors="ignore").replace("\x00", "").replace("\r", "")
+    data = path.read_bytes()
+    for encoding in ("utf-8-sig", "gb18030"):
+        try:
+            return data.decode(encoding).replace("\x00", "").replace("\r", "")
+        except UnicodeDecodeError:
+            pass
+    return ""
 
 
 def parse_all(out_dir: Path) -> dict:

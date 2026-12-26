@@ -4,11 +4,11 @@
   "limits": {
     "period_ratio_max": 0.85,
     "drift_eq_denom_min": 800,
-    "disp_ratio_max": 1.20,
-    "min_shear_ratio_pct": 1.60,
+    "disp_ratio_max": 1.2,
+    "min_shear_ratio_pct": 1.6,
     "gw_ejd_min": 1.4,
     "gw_ejd_no_pdelta": 2.7,
-    "mass_ratio_max": 1.50,
+    "mass_ratio_max": 1.5,
     "col_uc_max": 0.85,
     "eff_mass_min_pct": 90.0
   },
@@ -16,7 +16,11 @@
     "WO": "0.45",
     "roughness_contains": "B",
     "NAF": "7.00",
-    "KD_in": ["III", "Ⅲ", "3"],
+    "KD_in": [
+      "III",
+      "Ⅲ",
+      "3"
+    ],
     "group_contains": "二",
     "TG": "0.55",
     "TC": "0.80",
@@ -31,6 +35,118 @@
     "live_unfav": "17",
     "JB": "360",
     "JC": "360",
-    "check_snow_no_combo": true
+    "check_snow_no_combo": true,
+    "slab_self_weight": "是"
+  },
+  "scope": {
+    "floors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "base_floor": 1,
+    "eq_cases": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "prescribed_cases": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "max_mtime_span_seconds": 300
+  },
+  "concrete_by_floor": {
+    "1": {
+      "column": 40,
+      "wall": 40
+    },
+    "2": {
+      "column": 40,
+      "wall": 40
+    },
+    "3": {
+      "column": 40,
+      "wall": 40
+    },
+    "4": {
+      "column": 40,
+      "wall": 40
+    },
+    "5": {
+      "column": 40,
+      "wall": 40
+    },
+    "6": {
+      "column": 40,
+      "wall": 40
+    },
+    "7": {
+      "column": 35,
+      "wall": 35
+    },
+    "8": {
+      "column": 35,
+      "wall": 35
+    },
+    "9": {
+      "column": 35,
+      "wall": 35
+    },
+    "10": {
+      "column": 35,
+      "wall": 35
+    },
+    "11": {
+      "column": 35,
+      "wall": 35
+    },
+    "12": {
+      "column": 35,
+      "wall": 35
+    },
+    "13": {
+      "column": 35,
+      "wall": 35
+    },
+    "14": {
+      "column": 35,
+      "wall": 35
+    },
+    "15": {
+      "column": 35,
+      "wall": 35
+    },
+    "16": {
+      "column": 35,
+      "wall": 35
+    },
+    "17": {
+      "column": 35,
+      "wall": 35
+    }
   }
 }
